@@ -1,0 +1,121 @@
+.cart-item {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 16px rgba(123, 135, 148, 0.12);
+  border-radius: 4px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.cart-product-img {
+  width: 96px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.cart-item-details-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+  margin-left: 16px;
+  gap: 10px;
+}
+
+.cart-product-title-brand-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-product-title {
+  color: #171f46;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 0 4px;
+}
+
+.cart-product-brand {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.cart-quantity-container {
+  display: flex;
+  align-items: center;
+}
+
+.quantity-controller-btn {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-quantity {
+  color: #52606d;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 12px;
+}
+
+.total-price-remove-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-total-price {
+  color: #171f46;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.delete-btn {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-item {
+    padding: 20px 28px;
+  }
+
+  .cart-product-img {
+    width: 112px;
+    height: 132px;
+  }
+
+  .cart-item-details-container {
+    flex-direction: row;
+    align-items: center;
+    margin-left: 24px;
+    gap: 16px;
+  }
+
+  .cart-product-title-brand-container {
+    width: 240px;
+  }
+
+  .total-price-remove-container {
+    width: 180px;
+  }
+}
